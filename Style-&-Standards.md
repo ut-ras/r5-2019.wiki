@@ -18,8 +18,8 @@ Revision 0, 9/4/2018. Written by Tianshu Huang.
 
 ## Full Documentation
 If you want everyone to love you, please read the full style specifications:
-- [Python](https://github.com/ut-ras/r5-2019/wiki/Python-Style)
-- [C / C++](C-Style)
+- [Python](Python-Style) ([Example](Python-Example))
+- [C / C++](C-Style) ([Example](C-Example))
 
 ## The Basics
 If you really don't feel like reading the full documentation, just follow these rules until someone yells at you.
