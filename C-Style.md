@@ -1,5 +1,5 @@
 # C / C++ Style & Standards
-C and C++ don't have any "standard" styles, so we will define our own, in keeping with the spirit of PEP-8 for consistency.
+C and C++ don't have any "standard" styles, so we will define our own, in keeping with the spirit of PEP-8 for consistency. You can find example files [here](C-Example).
 
 
 ## Files
