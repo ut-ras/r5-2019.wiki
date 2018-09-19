@@ -142,44 +142,44 @@ class ExampleClass
  */
 uint16_t exampleFunction(EXAMPLE_TYPE exampleInput, uint32_t uselessInt)
 {
-	uint16_t six = EXAMPLE_DEFINE_SIX;
-	uint8_t eight;
+    uint16_t six = EXAMPLE_DEFINE_SIX;
+    uint8_t eight;
 
-	// Multiline statements should contain line breaks after arithmetic
-	// operators with indentation levels matching
-	eight = six + six - six + six - six + six -
-			six + six - six + six - six + six -
-			six + six - six + six - six + 2;
+    // Multiline statements should contain line breaks after arithmetic
+    // operators with indentation levels matching
+    eight = six + six - six + six - six + six -
+            six + six - six + six - six + six -
+            six + six - six + six - six + 2;
 
-	if(1 < 0)
-	{
-		// Don't actually use these names
-		EXAMPLE_TYPE randomStructWithVeryLongName;
-		uint32_t randomIntegerWithExtremelyVeryLongNameForNoGoodReason;
+    if(1 < 0)
+    {
+        // Don't actually use these names
+        EXAMPLE_TYPE randomStructWithVeryLongName;
+        uint32_t randomIntegerWithExtremelyVeryLongNameForNoGoodReason;
 
-		// Function arguments can start on new lines at a new indentation level
-		// If they are too long to fit on one line
-		exampleFunction(
-			randomStructWithVeryLongName,
-			randomIntegerWithExtremelyVeryLongNameForNoGoodReason,
-		);
+        // Function arguments can start on new lines at a new indentation level
+        // If they are too long to fit on one line
+        exampleFunction(
+            randomStructWithVeryLongName,
+            randomIntegerWithExtremelyVeryLongNameForNoGoodReason,
+        );
 
-		// Or the first argument can start on the same line, with subsequent
-		// arguments starting at the same column as the first argument
-		exampleFunction(randomStructWithVeryLongName,
-						randomIntegerWithExtremelyVeryLongNameForNoGoodReason);
-	}
+        // Or the first argument can start on the same line, with subsequent
+        // arguments starting at the same column as the first argument
+        exampleFunction(randomStructWithVeryLongName,
+                        randomIntegerWithExtremelyVeryLongNameForNoGoodReason);
+    }
 
-	// Multiline if statements should contain newlines after logical operators
-	// This is where putting the { on its own line comes in handy
-	if((eight < six) || (eight * eight < six * six) ||
-	   (eight + eight * six < eight + six * six))
-	{
-		eight++;
-	}
+    // Multiline if statements should contain newlines after logical operators
+    // This is where putting the { on its own line comes in handy
+    if((eight < six) || (eight * eight < six * six) ||
+       (eight + eight * six < eight + six * six))
+    {
+        eight++;
+    }
 
-	// Don't include redundant parentheses in return statements
-	return (uint16_t) '6' << eight | six;
+    // Don't include redundant parentheses in return statements
+    return (uint16_t) '6' << eight | six;
 }
 
 
@@ -192,7 +192,7 @@ uint16_t exampleFunction(EXAMPLE_TYPE exampleInput, uint32_t uselessInt)
  */
 void ExampleClass::exampleMethod (uint16_t number)
 {
-	exampleMember = number;
+    exampleMember = number;
 }
 
 // | | Make sure the file ends with a blank line | |
