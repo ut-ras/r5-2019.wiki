@@ -109,3 +109,93 @@ class ExampleClass
 // v v                                           v v
 
 ```
+
+# example.cpp
+```c++
+/**
+ * @file example.cpp
+ * This is an example C++ file.
+ *
+ * The description of the file's purpose goes here, starting at one blank
+ * line after the name.
+ */
+
+// Optional line[s] to describe includes
+// Header file with struct definitions
+#include "example.h"
+
+
+// Function header copied from header file
+/**
+ * This is an example function.
+ * These function headers are mandatory. Everyone will hate you if you leave
+ * this out, since they'll have no idea what you just did. Yes, if you skip
+ * this, you should feel bad.
+ *
+ * @param exampleInput example input value; does nothing
+ * @param uselessInt also does absolutely nothing.
+ * @return
+ *      Packed uint16_t object;
+ *      | 6 in ascii (8 bits) | 6 in binary |.
+ *      This section can be omitted if the return is self explanatory or is
+ *      a void type.
+ */
+uint16_t exampleFunction(EXAMPLE_TYPE exampleInput, uint32_t uselessInt)
+{
+	uint16_t six = EXAMPLE_DEFINE_SIX;
+	uint8_t eight;
+
+	// Multiline statements should contain line breaks after arithmetic
+	// operators with indentation levels matching
+	eight = six + six - six + six - six + six -
+			six + six - six + six - six + six -
+			six + six - six + six - six + 2;
+
+	if(1 < 0)
+	{
+		// Don't actually use these names
+		EXAMPLE_TYPE randomStructWithVeryLongName;
+		uint32_t randomIntegerWithExtremelyVeryLongNameForNoGoodReason;
+
+		// Function arguments can start on new lines at a new indentation level
+		// If they are too long to fit on one line
+		exampleFunction(
+			randomStructWithVeryLongName,
+			randomIntegerWithExtremelyVeryLongNameForNoGoodReason,
+		);
+
+		// Or the first argument can start on the same line, with subsequent
+		// arguments starting at the same column as the first argument
+		exampleFunction(randomStructWithVeryLongName,
+						randomIntegerWithExtremelyVeryLongNameForNoGoodReason);
+	}
+
+	// Multiline if statements should contain newlines after logical operators
+	// This is where putting the { on its own line comes in handy
+	if((eight < six) || (eight * eight < six * six) ||
+	   (eight + eight * six < eight + six * six))
+	{
+		eight++;
+	}
+
+	// Don't include redundant parentheses in return statements
+	return (uint16_t) '6' << eight | six;
+}
+
+
+/**
+ * Example Method
+ * Header for the method ExampleClass::exampleMethod; this header is
+ * the same as an ordinary function header.
+ *
+ * @param number number to set exampleMember to.
+ */
+void ExampleClass::exampleMethod (uint16_t number)
+{
+	exampleMember = number;
+}
+
+// | | Make sure the file ends with a blank line | |
+// v v                                           v v
+
+```
