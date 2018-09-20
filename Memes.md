@@ -1,5 +1,9 @@
 ## ASCII Art
 
+**Tools:**
+- [Image converter](http://www.glassgiant.com/ascii/)
+- [Word art](http://patorjk.com/software/taag)
+
 ### UT RAS in large isometric letters
 ```
        ___                               ___           ___           ___
