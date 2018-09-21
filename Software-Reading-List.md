@@ -4,6 +4,10 @@
 - Python 3, for vision and control
 - C++ / Arduino, for drivers
 
+## Frameworks
+- OpenCV (See below)
+- Numpy (with emphasis on linear algebra)
+
 ## OpenCV
 [OpenCV](https://opencv.org/) will be used to identify obstacles, cubes, the mothership, etc.
 
