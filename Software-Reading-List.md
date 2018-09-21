@@ -45,6 +45,7 @@
 - [PID controller](https://en.wikipedia.org/wiki/PID_controller)
 - [Markov chains](https://en.wikipedia.org/wiki/Markov_chain) and the (more useful for robotics) [Markov decision process](https://en.wikipedia.org/wiki/Markov_decision_process)
 - [Monte Carlo Tree Search](https://en.wikipedia.org/wiki/Monte_Carlo_tree_search)
+- [SLAM](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping) (Simultaneous Localization and Mapping)
 
 ## Frameworks
 - Possible web server run using [flask](http://flask.pocoo.org/) or [django](https://www.djangoproject.com/); this server would be used for controlling multiple robots or providing a debug output.
