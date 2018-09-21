@@ -9,3 +9,4 @@ See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
 
 ## Recommended reading
 - [Software](Software-Reading-List)
+- [Algorithm Writeups](https://v2.overleaf.com/read/qtrnrbgxrcdk) - algorithms will be added here as they are designed. Feel free to suggest changes.
