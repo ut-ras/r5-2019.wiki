@@ -2,7 +2,8 @@
 
 ## Languages
 - Python 3, for vision and control
-- C++ / Arduino, for drivers
+- [A few (many actually) Python tips](https://www.youtube.com/watch?v=OSGv2VnC0go) - watch this for some tips on how to be more 'pythonic'
+- C++ / Arduino
 
 ## Frameworks
 - OpenCV (See below)
