@@ -2,12 +2,14 @@
 
 ## Languages
 - Python 3, for vision and control
-- [A few (many actually) Python tips](https://www.youtube.com/watch?v=OSGv2VnC0go) - watch this for some tips on how to be more 'pythonic'
+    - [A few (many actually) Python tips](https://www.youtube.com/watch?v=OSGv2VnC0go) - watch this for some tips on how to be more 'pythonic'
+    - Take a look at ```threading``` and ```multiprocessing```
 - C++ / Arduino
 
 ## Frameworks
 - OpenCV (See below)
 - Numpy (with emphasis on linear algebra)
+- Possible web server run using [flask](http://flask.pocoo.org/) or [django](https://www.djangoproject.com/); this server would be used for controlling multiple robots or providing a debug output.
 
 ## OpenCV
 [OpenCV](https://opencv.org/) will be used to identify obstacles, cubes, the mothership, etc.
@@ -52,6 +54,3 @@
 - [Monte Carlo Tree Search](https://en.wikipedia.org/wiki/Monte_Carlo_tree_search)
 - [SLAM](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping) (Simultaneous Localization and Mapping)
 - Combinatorial Filters
-
-## Frameworks
-- Possible web server run using [flask](http://flask.pocoo.org/) or [django](https://www.djangoproject.com/); this server would be used for controlling multiple robots or providing a debug output.
