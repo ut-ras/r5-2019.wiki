@@ -5,6 +5,7 @@
     - [A few (many actually) Python tips](https://www.youtube.com/watch?v=OSGv2VnC0go) - watch this for some tips on how to be more 'pythonic'
     - Take a look at ```threading``` and ```multiprocessing```
 - C++ / Arduino
+    - May also be used to implement computations used in vision or decision making algorithms, and called as Python modules
 
 ## Frameworks
 - OpenCV (See below)
