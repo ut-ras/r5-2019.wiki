@@ -6,6 +6,7 @@
     - Take a look at ```threading``` and ```multiprocessing```
 - C++ / Arduino
     - May also be used to implement computations used in vision or decision making algorithms, and called as Python modules
+- [Rust?](https://doc.rust-lang.org/book/2018-edition/foreword.html)
 
 ## Frameworks
 - OpenCV (See below)
