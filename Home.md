@@ -9,3 +9,6 @@ See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
 
 ## Recommended reading
 - [Software](Software-Reading-List)
+
+## Algorithms
+- [Obstacle identification](https://v2.overleaf.com/read/qtrnrbgxrcdk) (incomplete)
