@@ -23,4 +23,8 @@ git submodule update --recursive --remote
 ## Team pages
 Put pages for your subteam's modules here!
 
+## Control
 - [Simulator](module-simulator)
+
+## Vision
+- [Erode / Dilate](module-erode-dilate)
