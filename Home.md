@@ -16,8 +16,6 @@ git submodule update --recursive --remote
 ## Things to read before starting
 - About [the branches](Branches)
 - [Style guide](Style-&-Standards)
-
-## Recommended reading
 - [Software](Software-Reading-List)
 
 ## Team pages
