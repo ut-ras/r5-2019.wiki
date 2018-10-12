@@ -54,5 +54,8 @@
 - [PID controller](https://en.wikipedia.org/wiki/PID_controller)
 - [Markov chains](https://en.wikipedia.org/wiki/Markov_chain) and the (more useful for robotics) [Markov decision process](https://en.wikipedia.org/wiki/Markov_decision_process)
 - [Monte Carlo Tree Search](https://en.wikipedia.org/wiki/Monte_Carlo_tree_search)
+
+## Control Algorithms
 - [SLAM](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping) (Simultaneous Localization and Mapping)
 - Combinatorial Filters
+- [Application of Kalman Filters to SLAM](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-20-Localization-Mapping-III.pdf) / [Extended Kalman Filters for SLAM](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-20-Localization-Mapping-III.pdf)
