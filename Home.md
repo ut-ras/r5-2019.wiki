@@ -6,6 +6,7 @@ See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
 ## Important Links
 - [Algorithms](https://v2.overleaf.com/read/qtrnrbgxrcdk)
 - [Hardware](Hardware)
+- [Quick intro to OpenCV](guide-opencv)
 
 ## Things to read before starting
 - About [the branches](Branches)
