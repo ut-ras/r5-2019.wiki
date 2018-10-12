@@ -1,4 +1,11 @@
 # Simulator Module
-Maintainers: Matthew (@RoboticFish), Mina (@minagawargious), Chad (@chadharthan)
 
+## Maintainers
+| | Slack | Github |
+| --- | --- | --- |
+| Matthew | @RoboticFish | @dimembermatt |
+| Mina | @minagawargious | @MinaGawargious |
+| Chad | @chadharthan | @chardharthan |
+
+## Links
 [PiSwarmSim](https://github.com/beckynaylor/PiSwarmSim)
