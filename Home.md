@@ -13,3 +13,7 @@ See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
 
 ## Recommended reading
 - [Software](Software-Reading-List)
+
+## Team pages
+Put pages for your subteam's modules here!
+[Simulator](module-simulator)
