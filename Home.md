@@ -3,6 +3,11 @@
 ## About Region V
 See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
 
+**NOTE:** after cloning, you will need to separately clone submodules if you want access to submodule dependencies:
+```shell
+git submodule update --recursive --remote
+```
+
 ## Important Links
 - [Algorithms](https://v2.overleaf.com/read/qtrnrbgxrcdk)
 - [Hardware](Hardware)
