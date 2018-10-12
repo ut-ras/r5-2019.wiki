@@ -3,12 +3,13 @@
 ## About Region V
 See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
 
+## Important Links
+- [Algorithms](https://v2.overleaf.com/read/qtrnrbgxrcdk)
+- [Hardware](Hardware)
+
 ## Things to read before starting
 - About [the branches](Branches)
 - [Style guide](Style-&-Standards)
 
 ## Recommended reading
 - [Software](Software-Reading-List)
-
-## Algorithms
-- [Obstacle identification](https://v2.overleaf.com/read/qtrnrbgxrcdk) (incomplete)
