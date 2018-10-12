@@ -1,4 +1,5 @@
 # Getting Started with OpenCV
+This guide isn't very complete. If you have experience with OpenCV, or figured out a few things while learning, feel free to add to this page!
 
 ## Installing OpenCV
 
