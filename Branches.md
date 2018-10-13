@@ -16,9 +16,21 @@ git checkout control
 git merge master
 ```
 
-Once you've committed and pushed your changes to your team branch, issue a pull request. Click on the ```Pull requests``` tab of the repository page, and click the ```New Pull Request``` button. Then, select your branch (```control```, ```drive```, etc), and the destination branch (which should usually be ```dev```).
+Once you've committed and pushed your changes to your team branch, issue a pull request. Click on the ```Pull requests``` tab of the repository page, and click the ```New Pull Request``` button. Then, select your branch, and the destination branch (which should usually be ```dev```).
 
 After your pull request is committed, it must be reviewed and approved before it can be merged. While anyone can review or approve a pull request, only repository administrators can make the final merge. Administrators should check that the code has been fully reviewed (preferably in part by themselves) before merging.
+
+## Creating a new branch
+Branches should be named according to the format ```module/submodule```. Modules currently include ```vision```, ```control```, ```tools```, and ```drivers```; the module for an issue should be one of the tags on that issue.
+
+For example, the ```convexhull``` submodule in ```vision``` should be stored in a branch ```vision/convexhull```:
+
+```shell
+git branch vision/convexhull
+git checkout vision/convexhull
+# make your changes
+git push --set-upstream origin vision/convexhull
+```
 
 ## master
 - Protected
@@ -38,10 +50,3 @@ After your pull request is committed, it must be reviewed and approved before it
 - People will probably hate you if you abuse this, but it's not a big deal
 - Memes are allowed
 
-## drive
-- Drive team development branch
-- Please don't commit to this branch if you're not in the drive team
-
-## control
-- Control team development branch
-- Please don't commit to this branch if you're not in the control team
