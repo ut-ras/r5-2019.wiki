@@ -1,4 +1,4 @@
-#DB_Scan Submodule of Vision
+# DBSCAN Submodule of Vision
 
 ## Maintainers
 | | Slack | Github |
