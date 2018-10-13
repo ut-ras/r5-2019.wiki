@@ -58,4 +58,4 @@
 ## Control Algorithms
 - [SLAM](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping) (Simultaneous Localization and Mapping)
 - Combinatorial Filters
-- [Application of Kalman Filters to SLAM](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-20-Localization-Mapping-III.pdf) / [Extended Kalman Filters for SLAM](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-20-Localization-Mapping-III.pdf)
+- [Application of Kalman Filters to SLAM](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-20-Localization-Mapping-III.pdf) / [Extended Kalman Filters for SLAM](http://www.iri.upc.edu/people/jsola/JoanSola/objectes/curs_SLAM/SLAM2D/SLAM%20course.pdf)
