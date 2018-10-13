@@ -26,3 +26,4 @@ Put pages for your subteam's modules here!
 
 ### Vision
 - [Erode / Dilate](module-erode-dilate)
+- [DBSCAN](DB_Scan)
