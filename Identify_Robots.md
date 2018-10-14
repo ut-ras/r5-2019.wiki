@@ -11,6 +11,3 @@
 
 ## Usage
 Info on how to use this module goes here.
-
-## ???
-You can put anything about your module here.
