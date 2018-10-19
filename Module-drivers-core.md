@@ -13,18 +13,20 @@
 ### `robotcore` module
 `core.robotcore` contains abstract representations of robot subsystems intended to provide a common interface for both simulated and actual robots.
 
-#### `RobotFrame`
-A `RobotFrame` represents an entire robot. It holds collections of various mechanisms, namely `Motor`s.
-
-#### `Motor`
-Encapsulates the kinematic state of a motor (its instantaneous position, velocity, acceleration, and jerk). Descendants of `Motor` define an `update` method that updates the state in some way. For example, a `StepperMotor` is updated with a position `x` and a timestamp `t`, and its kinematics are calculated by approximating the slopes of dx/dt, dx2/dt2, and dx3/dt3.
+* `Subsystem` - Parent of all subsystems. Holds a unique name by which to identify the system
+* `Motor` - Parent of all motor types. Holds a `robotmotion.MotionState` and the timestamp of the last update
+* `StepperMotor` - Type of `Motor` that can be updated with a position `x` and a timestamp `t`. Velocity, acceleration, and jerk are then calculated by approximating the slopes of `dx/dt`, `d2x/dt2`, and `d3x/dt3`.
+* `BinaryActuator` - An actuator with a binary state, such as a servo claw
+* `AnalogActuator` - An actuator with a bounded state, such as a linear slide
+* `RobotFrame` - Represents a single robot with a set of subsystems. Subsystems can be accessed by unique identifier via `get_subsys(str)`
 
 ### `robotmotion` module
 `core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
 
-#### `MotionProfile`
-A motion profile, at its simplest, is a velocity vs. time graph that describes the movement of an object in one dimension. Usually the graph is constructed in such a way that the object travels a precise distance and never violates some maximum velocity, acceleration, and jerk.
+* `MotionProfile` - Represents a motion profile fitted to some `MotionConstraints` and a pair of `MotionState`s. Target states at specific points in time within the profile can be fetched with `state_at(float)`
+* `MotionState` - An instantaneous kinematic state in 1D space; `<pos, vel, accel, jerk, time>`
+* `make_tri` - Generates both a velocity-biased and acceleration-biased and returns whichever is more time-optimal (see the docstrings)
+* `make_trap` - Generates a trapezoidal profile
+* `make_scurve` - Generates an S-curve profile
 
-Motion profiles are described by the shape of the velocity vs. time graph they create. The common types are triangular, trapezoidal, and S-curve.
-
-`make_tri`, `make_trap`, and `make_scurve` generate their respective profiles for some motion constraints and set of endpoints. `MotionProfile.state_at(t)` returns a `MotionState` representing the target state at time `t`.
+The profiling algorithms have some drawbacks. See the notes at the top of `drivers/core/robotmotion.py`.
