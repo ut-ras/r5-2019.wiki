@@ -16,13 +16,13 @@
 #### `RobotFrame`
 A `RobotFrame` represents an entire robot. It holds collections of various mechanisms, namely `Motor`s.
 
-#### 'Motor'
+#### `Motor`
 Encapsulates the kinematic state of a motor (its instantaneous position, velocity, acceleration, and jerk). Descendants of `Motor` define an `update` method that updates the state in some way. For example, a `StepperMotor` is updated with a position and a timestamp, and its kinematics are calculated by approximating the slopes of dp/dt, dp2/dt2, and dp3/dt3.
 
 ### `robotmotion` module
 `core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
 
-#### 'MotionProfile`
+#### `MotionProfile`
 A motion profile, at its simplest, is a velocity vs. time graph that describes the movement of an object in one dimension. Usually the graph is constructed in such a way that the object travels a precise distance and never violates some maximum velocity, acceleration, and jerk.
 
 Motion profiles are described by the shape of the velocity vs. time graph they create. The common types are triangular, trapezoidal, and S-curve.
