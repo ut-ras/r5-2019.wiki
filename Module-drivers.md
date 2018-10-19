@@ -17,7 +17,7 @@
 A `RobotFrame` represents an entire robot. It holds collections of various mechanisms, namely `Motor`s.
 
 #### `Motor`
-Encapsulates the kinematic state of a motor (its instantaneous position, velocity, acceleration, and jerk). Descendants of `Motor` define an `update` method that updates the state in some way. For example, a `StepperMotor` is updated with a position and a timestamp, and its kinematics are calculated by approximating the slopes of dp/dt, dp2/dt2, and dp3/dt3.
+Encapsulates the kinematic state of a motor (its instantaneous position, velocity, acceleration, and jerk). Descendants of `Motor` define an `update` method that updates the state in some way. For example, a `StepperMotor` is updated with a position `x` and a timestamp `t`, and its kinematics are calculated by approximating the slopes of dx/dt, dx2/dt2, and dx3/dt3.
 
 ### `robotmotion` module
 `core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
