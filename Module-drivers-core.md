@@ -1,4 +1,4 @@
-# Module drivers
+# Module `drivers/core`
 
 ## Maintainers
 | | Slack | Github |
