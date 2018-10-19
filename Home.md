@@ -24,6 +24,9 @@ Put pages for your subteam's modules here!
 ### Control
 - [Simulator](module-simulator)
 
+### Drivers
+- [Core](module-drivers-core)
+
 ### Vision
 - [Erode / Dilate](module-erode-dilate)
 - [DBSCAN](DB_Scan)
