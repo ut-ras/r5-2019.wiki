@@ -18,7 +18,7 @@
 * `StepperMotor` - Type of `Motor` that can be updated with a position `x` and a timestamp `t`. Velocity, acceleration, and jerk are then calculated by approximating the slopes of `dx/dt`, `d2x/dt2`, and `d3x/dt3`.
 * `BinaryActuator` - An actuator with a binary state, such as a servo claw
 * `AnalogActuator` - An actuator with a bounded state, such as a linear slide
-* `RobotFrame` - Represents a single robot with a set of subsystems. Subsystems can be accessed by unique identifier via `get_subsys(str)`
+* `RobotFrame` - Represents a collection of subsystem states and a sequence of instructions associated with them. Frames are run as their own threads; implementations should override `run()`
 
 ### `robotmotion` module
 `core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
