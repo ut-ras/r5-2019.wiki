@@ -26,7 +26,7 @@
 * `MotionProfile` - Represents a motion profile fitted to some `MotionConstraints` and a pair of `MotionState`s. Target states at specific points in time within the profile can be fetched with `state_at(float)`
 * `MotionConstraints` - The maximum velocity, acceleration, and jerk magnitudes allowed for a particular profile
 * `MotionState` - An instantaneous kinematic state in 1D space; `<pos, vel, accel, jerk, time>`
-* `make_tri` - Generates both a velocity-biased and acceleration-biased and returns whichever is more time-optimal (see the docstrings)
+* `make_tri` - Generates both a velocity-biased and acceleration-biased triangular profile and returns whichever is more time-optimal (see the docstrings)
 * `make_trap` - Generates a trapezoidal profile
 * `make_scurve` - Generates an S-curve profile
 
