@@ -37,4 +37,4 @@ Setup and use instructions for the robots and base station.
 
 ### Setup and Configuration
 
-- [Host](Raspberry-Pi-Setup:-Host)
+- [Host](Raspberry-Pi-Setup---Host)
