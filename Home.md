@@ -31,3 +31,9 @@ Put pages for your subteam's modules here!
 - [Erode / Dilate](module-erode-dilate)
 - [DBSCAN](DB_Scan)
 - [Identify Robots](Identify_Robots)
+
+## Swarm Setup and Usage
+Setup and use instructions for the robots and base station.
+
+### Setup and Configuration
+- [Host](Raspberry-Pi-Setup:-Host)
