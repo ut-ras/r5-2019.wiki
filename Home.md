@@ -35,6 +35,7 @@ Put pages for your subteam's modules here!
 - [Core](module-drivers-core)
 
 ### Vision
+- [Core](module-core)
 - [Erode / Dilate](module-erode-dilate)
 - [DBSCAN](DB_Scan)
 - [Identify Robots](Identify_Robots)
