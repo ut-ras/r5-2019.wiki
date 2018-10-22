@@ -23,6 +23,8 @@ git submodule update --recursive --remote
 - [Style guide](Style-&-Standards)
 - [Software](Software-Reading-List)
 
+***
+
 ## Team pages
 Put pages for your subteam's modules here!
 
@@ -36,6 +38,8 @@ Put pages for your subteam's modules here!
 - [Erode / Dilate](module-erode-dilate)
 - [DBSCAN](DB_Scan)
 - [Identify Robots](Identify_Robots)
+
+***
 
 ## Swarm Setup and Usage
 Setup and use instructions for the robots and base station.
