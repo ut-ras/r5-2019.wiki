@@ -36,5 +36,5 @@ Put pages for your subteam's modules here!
 Setup and use instructions for the robots and base station.
 
 ### Setup and Configuration
-
-- [Host](Host-Setup)
+- [General](General-rPi-Setup)
+- [Host](Host-rPi-Setup)
