@@ -1,19 +1,24 @@
 # Region V 2018-2019
 
-## About Region V
-See the [project board](https://github.com/ut-ras/r5-2019/projects/1)
+## Important Links
+- [Algorithms](https://v2.overleaf.com/read/qtrnrbgxrcdk)
+- [Hardware](Hardware)
+- [Project Board](https://github.com/ut-ras/r5-2019/projects/1)
 
+## Getting Started
+1. Clone the repository.
+```
+git clone https://github.com/ut-ras/r5-2019
+```
 **NOTE:** after cloning, you will need to separately clone submodules if you want access to submodule dependencies:
 ```shell
 git submodule update --recursive --remote
 ```
+2. [Check out](Branches) the desired branch.
+3. Read the [Style guide](Style-&-Standards)
 
-## Important Links
-- [Algorithms](https://v2.overleaf.com/read/qtrnrbgxrcdk)
-- [Hardware](Hardware)
+## Things to read
 - [Quick intro to OpenCV](guide-opencv)
-
-## Things to read before starting
 - About [the branches](Branches)
 - [Style guide](Style-&-Standards)
 - [Software](Software-Reading-List)
