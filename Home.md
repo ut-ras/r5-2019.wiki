@@ -1,9 +1,9 @@
 # Region V 2018-2019
 
 ## Important Links
-- [Algorithms](https://v2.overleaf.com/read/qtrnrbgxrcdk)
-- [Hardware](Hardware)
-- [Project Board](https://github.com/ut-ras/r5-2019/projects/1)
+- [**Algorithms**](https://v2.overleaf.com/read/qtrnrbgxrcdk)
+- [**Hardware**](Hardware)
+- [**Project Board**](https://github.com/ut-ras/r5-2019/projects/1)
 
 ## Getting Started
 1. Clone the repository.
