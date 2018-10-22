@@ -12,7 +12,7 @@
 For a complete description, see the rust doc (```cargo build```).
 
 ### Create images
-Todo (image ingest routines TBD)
+Todo (image ingest routines and python interface TBD)
 
 ### Data type
 The image data type is given as an ```Image``` struct:
