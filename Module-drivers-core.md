@@ -39,3 +39,28 @@ Contains the actual motion profile generation algorithms.
 * `make_scurve` - Generates an S-curve (seven-segment, jerk-limited) profile
 
 The profiling algorithms have some drawbacks. See the notes at the top of `drivers/core/profiling.py`.
+
+An overly verbose example of using a motion profile:
+
+```python
+from core.robotmotion import MotionState, MotionConstraints
+from core.profiling import make_scurve
+
+initial_position = 0
+initial_velocity = 0
+
+final_position = 100
+final_velocity = 0
+
+max_velocity = 10
+max_acceleration = 5
+max_jerk = 5
+
+profile = make_scurve(MotionState(initial_position, initial_velocity),
+                      MotionState(final_position, final_velocity),
+                      MotionConstraints(max_velocity, max_acceleration, max_jerk))
+
+...
+
+middle_state = profile.state_at(profile.duration / 2)
+```
