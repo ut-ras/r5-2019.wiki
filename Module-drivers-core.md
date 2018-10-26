@@ -59,14 +59,9 @@ max_jerk = 5
 profile = make_scurve(MotionState(initial_position, initial_velocity),
                       MotionState(final_position, final_velocity),
                       MotionConstraints(max_velocity, max_acceleration, max_jerk))
-```
 
-And applying this in a feedback loop:
+middle_state = profile.state_at(profile.duration / 2)
 
-```python
-def update(current_time, current_state):
-    target_state = profile.state_at(current_time)
-    velocity_error = target_state.v - current_state.v
-    velocity_update = velocity_pid.update(velocity_error, current_time)
-    drivetrain.update(velocity_update)
+with middle_state as s:
+    middle_pos, middle_vel, middle_accel, middle_jerk = s.x, s.v, s.a, s.j
 ```
