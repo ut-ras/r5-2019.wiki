@@ -61,7 +61,8 @@ profile = make_scurve(MotionState(initial_position, initial_velocity),
                       MotionConstraints(max_velocity, max_acceleration, max_jerk))
 
 middle_state = profile.state_at(profile.duration / 2)
-
-with middle_state as s:
-    middle_pos, middle_vel, middle_accel, middle_jerk = s.x, s.v, s.a, s.j
+middle_position = middle_state.x
+middle_velocity = middle_state.v
+middle_accel = middle_state.a
+middle_jerk = middle_state.j
 ```
