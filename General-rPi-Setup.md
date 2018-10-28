@@ -52,4 +52,4 @@ network={
 }
 ```
 
-with the `ca_cert` being set to the location of the certificate for utexas or other network you are using, which may be downloaded at the bottom of [this](https://management.pna.utexas.edu/howto/other.html) page. You should place the certificate in an easy to find place, such as `/etc/wpa_supplicant/certs`. 
+with the `ca_cert` being set to the location of the certificate for utexas or other network you are using, which may be downloaded at the bottom of [this](https://management.pna.utexas.edu/howto/other.html) page. You should place the certificate in an easy to find place, such as `/etc/wpa_supplicant/certs`.
