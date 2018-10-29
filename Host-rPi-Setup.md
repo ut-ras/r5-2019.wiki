@@ -3,6 +3,8 @@ The set-up needed to get the base Raspberry Pi which hosts the network up and ru
 
 The host Raspberry Pi requires two Wi-Fi adapters, here we use a Edimax EW-7811Un to supplement the on-board wireless adapter of the Raspberry Pi 3B+. 
 
+// Under Construction - Ben Belov
+
 ## Static naming of adapters/interfaces
 
 ## Disabling WPA supplicant on AP adapter
