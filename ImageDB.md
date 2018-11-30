@@ -3,7 +3,7 @@
 ## Maintainers
 | | Slack | Github |
 | --- | --- | --- |
-| Michael Munoz |  | @michaeltheshisno |
+| Michael Munoz | @michaelmunoz | @michaeltheshisno |
 
 ## Operation
 
