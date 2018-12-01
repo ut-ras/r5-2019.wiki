@@ -30,6 +30,7 @@ Put pages for your subteam's modules here!
 
 ### Control
 - [Simulator](module-simulator)
+- [Task Manager](Task-Manager)
 
 ### Drivers
 - [Core](module-drivers-core)
