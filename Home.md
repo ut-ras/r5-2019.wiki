@@ -14,8 +14,12 @@ git clone https://github.com/ut-ras/r5-2019
 ```shell
 git submodule update --recursive --remote
 ```
-2. [Check out](Branches) the desired branch.
-3. Read the [Style guide](Style-&-Standards)
+2. Install dependencies; in the ```r5-2019``` directory, run
+```shell
+pip install -r requirements.txt
+```
+3. [Check out](Branches) the desired branch.
+4. Read the [Style guide](Style-&-Standards)
 
 ## Things to read
 - [Quick intro to OpenCV](guide-opencv)
