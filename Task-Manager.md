@@ -7,6 +7,13 @@ Task Manager module with server and client implementations
 | --- | --- | --- |
 | Tianshu| @tianshu.huang | @thetianshuhuang|
 
+## Dependencies
+### Internal
+- imagedb
+### External
+- numpy
+- requests
+
 ## Examples
 Creating and running a task server:
 ```python
