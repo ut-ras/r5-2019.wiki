@@ -35,10 +35,10 @@ Put pages for your subteam's modules here!
 ### Control
 - [Simulator](module-simulator)
 - [Task Manager](Task-Manager)
+- [Tester](Tester)
 
 ### Drivers
 - [Core](module-drivers-core)
-- [Tester](Tester)
 
 ### Vision
 - [Core](module-core)
