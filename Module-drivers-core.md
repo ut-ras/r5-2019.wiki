@@ -17,7 +17,7 @@ Contains the lowest-level robot class.
 * `RobotFrame` - A threaded encapsulation of subsystem states and an instruction sequence associated with them. Implementations should override `loop`
 
 ### `robotcore` module
-`core.robotcore` contains abstract representations of robot subsystems intended to provide a common interface for both simulated and actual robots.
+`drivers.core.robotcore` contains abstract representations of robot subsystems intended to provide a common interface for both simulated and actual robots.
 
 * `Subsystem` - Parent of all subsystems. Holds a unique name by which to identify the system
 * `Motor` - Parent of all motor types. Holds a `robotmotion.MotionState` and the timestamp of the last update
@@ -26,39 +26,31 @@ Contains the lowest-level robot class.
 * `AnalogActuator` - An actuator with a bounded state, such as a linear slide
 
 ### `robotmotion` module
-`core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
+`drivers.core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
 
-* `MotionProfile` - Represents a motion profile fitted to some `MotionConstraints` and a pair of `MotionState`s. Target states at specific points in time within the profile can be fetched with `state_at(float)`
-* `MotionConstraints` - The maximum velocity, acceleration, and jerk magnitudes allowed for a particular profile
-* `MotionState` - An instantaneous kinematic state in 1D space; `<pos, vel, accel, jerk, time>`
+* `MotionProfile` - Represents a motion profile fitted to some endpoints and constraints. Target states at specific points in time within the profile can be fetched with `state_at(float)`
+* `MotionState` - An instantaneous kinematic state in 1D space; `<pos, vel, accel, jerk, time>`. Clients shouldn't have to use this
+* `MotionSegment` - A `MotionState` held for some period of time. Clients shouldn't have to use this
 
 ### `profiling` module
 Contains the actual motion profile generation algorithms.
 
-* `make_trap` - Generates a trapezoidal (three-segment, acceleration-limited) profile
-* `make_scurve` - Generates an S-curve (seven-segment, jerk-limited) profile
+* `make_sym_trap` - Generates a symmetrical trapezoidal (three-segment, acceleration-limited) profile
 
-The profiling algorithms have some drawbacks. See the notes at the top of `drivers/core/profiling.py`.
+The algorithms in this module generate only profiles with zero endpoint velocities, as this allows for total fault tolerance. Legacy algorithms for generating asymmetrical profiles can be found in `drivers.core.legacy.profiling`, though these are easily broken.
 
 An overly verbose example of using a motion profile:
 
 ```python
-from core.robotmotion import MotionState, MotionConstraints
-from core.profiling import make_scurve
+from drivers.core.profiling import make_sym_trap
 
 initial_position = 0
-initial_velocity = 0
-
 final_position = 100
-final_velocity = 0
 
 max_velocity = 10
 max_acceleration = 5
-max_jerk = 5
 
-profile = make_scurve(MotionState(initial_position, initial_velocity),
-                      MotionState(final_position, final_velocity),
-                      MotionConstraints(max_velocity, max_acceleration, max_jerk))
+profile = make_sym_trap(initial_position, final_position, max_velocity, max_acceleration)
 
 middle_state = profile.state_at(profile.duration / 2)
 middle_position = middle_state.x
