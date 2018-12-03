@@ -38,6 +38,7 @@ Put pages for your subteam's modules here!
 
 ### Drivers
 - [Core](module-drivers-core)
+- [Tester](Tester)
 
 ### Vision
 - [Core](module-core)
