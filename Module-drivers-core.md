@@ -28,7 +28,7 @@ Contains the lowest-level robot class.
 ### `robotmotion` module
 `drivers.core.robotmotion` contains things relating to motion planning and profiling. Like `robotcore`, this module is built to be common ground for the simulator and the robot.
 
-* `MotionProfile` - Represents a motion profile fitted to some endpoints and constraints. Target states at specific points in time within the profile can be fetched with `state_at(float)`
+* `MotionProfile` - Represents a motion profile fitted to some endpoints and constraints. Target states at specific points in time within the profile can be fetched with `state_at`
 * `MotionState` - An instantaneous kinematic state in 1D space; `<pos, vel, accel, jerk, time>`. Clients shouldn't have to use this
 * `MotionSegment` - A `MotionState` held for some period of time. Clients shouldn't have to use this
 
@@ -36,8 +36,9 @@ Contains the lowest-level robot class.
 Contains the actual motion profile generation algorithms.
 
 * `make_sym_trap` - Generates a symmetrical trapezoidal (three-segment, acceleration-limited) profile
+* `make_sym_scurve` - Generates a symmetrical S-curve(seven-segment, acceleration- and jerk-limited) profile
 
-The algorithms in this module generate only profiles with zero endpoint velocities, as this allows for total fault tolerance. Legacy algorithms for generating asymmetrical profiles can be found in `drivers.core.legacy.profiling`, though these are easily broken.
+The algorithms in this module generate only profiles with zero endpoint velocities, as this allows for complete tolerance of constraints that would have otherwise produced malformed profiles.
 
 An overly verbose example of using a motion profile:
 
