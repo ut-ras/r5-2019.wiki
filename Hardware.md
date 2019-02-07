@@ -14,3 +14,10 @@ IDC Pinout
 5: OUT B
 
 6: GND
+
+
+# PCB
+Todo:
+*Isolate switch
+*Voltage test points
+*LEDs + switches
