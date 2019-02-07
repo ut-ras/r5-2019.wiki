@@ -18,6 +18,6 @@ IDC Pinout
 
 # PCB
 Todo:
-*Isolate switch
-*Voltage test points
-*LEDs + switches
+* Isolate switch
+* Voltage test points
+* LEDs + switches
