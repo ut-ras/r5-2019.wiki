@@ -15,6 +15,19 @@ IDC Pinout
 
 6: GND
 
+Raspberry Pi Zero Pinout:
+[https://pinout.xyz/](https://pinout.xyz/)
+
+![](https://i.imgur.com/adENoBS.png)
+
+DC Motors: 
+6, 13 (motor output A1 and B1)
+5, 0 (encoder A1 and B1)
+
+27, 22 (motor output A2, B2)
+10, 9 (encoder A2 and B2)
+
+Ground Pin ( wherever there is one )
 
 # PCB
 Todo:
