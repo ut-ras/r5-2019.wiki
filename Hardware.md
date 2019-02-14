@@ -27,7 +27,7 @@ DC Motors:
 27, 22 (motor output A2, B2)
 10, 9 (encoder A2 and B2)
 
-Ground Pin ( wherever there is one )
+Ground Pin
 
 # PCB
 Todo:
