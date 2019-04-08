@@ -13,7 +13,7 @@ Raspberry Pi
 |
 |--<SPI>--Atmega328p
 |          |--<2xPWM>--Motor controllers
-|          |--<2x interrupt, 2x GPIO>---Encoders
+|          |--<2x interrupt, 2x GPIO>---Encoders (A XOR B, A for each channel)
 |          |--<GPIO>--GPIO Headers
 |          |--<ADC>--Battery Voltage Sensing
 |
@@ -27,6 +27,7 @@ Raspberry Pi
 
 ## BOM
 - Atmega328p
+- 2x XOR gate - 74LVC1G86
 - PCA9685 Servo Driver
 - Voltage Regulator
 - DRV8835?
