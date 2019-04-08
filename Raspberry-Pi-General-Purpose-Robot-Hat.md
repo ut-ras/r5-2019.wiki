@@ -12,10 +12,10 @@
 Raspberry Pi
 |
 |--<SPI>--Atmega328p
-|--<UART>--|
 |          |--<2xPWM>--Motor controllers
 |          |--<2x interrupt, 2x GPIO>---Encoders
 |          |--<GPIO>--GPIO Headers
+|          |--<ADC>--Battery Voltage Sensing
 |
 |--<I2C>--PCA9685
 |          |--<16xPWM>--16x Servo Headers
