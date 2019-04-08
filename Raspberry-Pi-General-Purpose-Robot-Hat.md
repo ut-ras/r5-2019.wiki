@@ -7,7 +7,19 @@
 - PID and quadrature friendly (big task for 4+ motors)
 - Motor current limiting
 
+## Architecture
+```
+Raspberry Pi
+|
+|--<SPI>--Atmega328p
+|          |--<2xPWM>-- Motor controllers
+|          |--<2x interrupt, 2x GPIO>--- Encoders
+|--<I2C>--PCA9685
+|          |--<16xPWM>--16x Servo Headers
+```
+
 ## BOM
 - Atmega328p
 - PCA9685 Servo Driver
-- DRV8835
+- Voltage Regulator
+- DRV8835?
