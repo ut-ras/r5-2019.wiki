@@ -1,3 +1,3 @@
 - Battery Protection
 - Battery level sensing
-- Good servo control (what does this mean?)
+- Servo control with easing, or control which does not rely on Arduino timer interrupts (which cause twitching)
