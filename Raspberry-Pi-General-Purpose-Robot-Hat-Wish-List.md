@@ -1,0 +1,3 @@
+- Battery Protection
+- Battery level sensing
+- Good servo control (what does this mean?)
