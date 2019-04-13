@@ -43,7 +43,7 @@ Battery Bus
 ```
 ### BOM
 Cost/Per | QTY | Item
---+--+--
+--|--|--
 $4.32 | 1 | ATMEGA2560
 
 
