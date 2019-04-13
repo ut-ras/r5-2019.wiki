@@ -8,6 +8,10 @@
 - Motor current limiting
 
 ## Architecture
+
+
+
+### Rejected Ideas
 ```
 Raspberry Pi
 |
