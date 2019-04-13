@@ -8,7 +8,43 @@
 - Motor current limiting
 
 ## Architecture
-
+### Data
+```
+Raspberry Pi
+|
+|--<UART>--Atmega2560
+|          |--<2xPWM>--Motor controllers
+|          |--<2x interrupt, 2x GPIO>---Encoders (A XOR B, A for each channel)
+|          |--<GPIO>--GPIO Headers
+|          |--<ADC>--Battery Voltage Sensing
+|
+|--<GPIO>--GPIO Headers
+|
+|--<GPIO>--Onboard Buttons, Switches
+```
+### Power
+```
+Battery Bus
+ ||
+ ++----/2----+                      
+ ||          |
+[VREG]       | voltage sense, current sense
+ ||          |
+ ++---Atmega2560P---+
+ ||                 |
+ ++---Raspbery Pi   |
+ ||       |         |
+ ||       |         |
+[ESTOP]---+---------+ estop sense
+ ||
+ ++===Motor bus
+ ||
+ ++===External power bus
+```
+### BOM
+Cost/Per | QTY | Item
+--+--+--
+$4.32 | 1 | ATMEGA2560
 
 
 ### Rejected Ideas
@@ -29,7 +65,7 @@ Raspberry Pi
 |--<GPIO>--Onboard Buttons, Switches
 ```
 
-## BOM
+#### BOM
 - Atmega328p
 - 2x XOR gate - 74LVC1G86
 - PCA9685 Servo Driver
