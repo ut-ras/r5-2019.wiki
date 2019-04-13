@@ -14,9 +14,10 @@ Raspberry Pi
 |
 |--<UART>--Atmega2560
 |          |--<2xPWM>--Motor controllers
-|          |--<2x interrupt, 2x GPIO>---Encoders (A XOR B, A for each channel)
+|          |--<4x interrupt>---Encoders (A XOR B, A for each channel)
 |          |--<GPIO>--GPIO Headers
 |          |--<ADC>--Battery Voltage Sensing
+|          |--<ADC>--Battery Current Sensing
 |
 |--<GPIO>--GPIO Headers
 |
