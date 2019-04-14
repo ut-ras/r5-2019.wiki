@@ -6,6 +6,8 @@
 - 2x DRV8835 drivers, or a drop-in interface for different drivers (or stepper drivers)
 - PID and quadrature friendly (big task for 4+ motors)
 - Motor current limiting
+- IMU
+- 2x quadrature odometry wheels
 
 ## Architecture
 ### Data
