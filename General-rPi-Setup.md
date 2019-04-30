@@ -56,7 +56,7 @@ with `ca_cert` being set to the location of the certificate for utexas which may
 
 For a additional veil of security for your wi-fi password which may be shared with other services, it is recommended one does not use their plaintext password but the NTLM hash of their password. To generate the NTLM hash of your password run
 ```
-echo -n plaintext_password_here | iconv -t utf16le | openssl md4
+echo -n plaintext_password_here | iconv -t UTF-16LE | openssl md4
 ```
 and enter it into the wpa_supplicant configuration as shown above.
 
